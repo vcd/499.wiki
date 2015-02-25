@@ -15,6 +15,9 @@
 * [Get Started With GitHub Pages (Plus Bonus Jekyll) via 24 Ways](http://24ways.org/2013/get-started-with-github-pages/)
 * [Screencast via Dev Tips](https://www.youtube.com/watch?v=iWowJBRMtpc)
 
+## Files
+
+* [Jekyll Demo](https://github.com/vcd/jekyll-demo)
 ## References
 
 * [Official Jekyll Documentation](http://jekyllrb.com/)
