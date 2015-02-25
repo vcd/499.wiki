@@ -10,6 +10,7 @@
 
 ## Tutorials
 
+* [Jekyll Screencast via Miijingo](https://db.tt/vifaFw4c)
 * [Getting Started with Jekyll via Tuts Plus](http://code.tutsplus.com/tutorials/using-jekyll--cms-20956)
 * [Get Started With GitHub Pages (Plus Bonus Jekyll) via 24 Ways](http://24ways.org/2013/get-started-with-github-pages/)
 * [Screencast via Dev Tips](https://www.youtube.com/watch?v=iWowJBRMtpc)
