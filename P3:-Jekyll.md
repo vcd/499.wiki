@@ -21,3 +21,17 @@
 ## References
 
 * [Official Jekyll Documentation](http://jekyllrb.com/)
+
+Write you own tutorial for this project. Address the following points in your summaries: 
+
+1. Yay, or Nay? Do we add this to Web 3 projects? 
+  * -- Thomas Response -- Yay
+2. If Yay/Nay, why? Write a short summary. 
+  * -- Thomas Response -- I thoroughly enjoyed this project even though it took a great deal of time. I was able to use all previously learned skills of CSS3, mobile first development, jQuery, and javascript while adding on a new skill of using the content management system Jekyll. It made an excellent culmination type project for all that I've learned.
+3. In detail, address the following: 
+  * Describe the process in evaluating this project.
+  * -- Thomas Response -- I got the card information and images from http://www.mtgsalvation.com/spoilers/148-dragons-of-tarkir. In order to extract the card information most quickly from the site, I developed a java program that parsed through site's source code and created a .markdown file for each card. All the while I was investing time into styling my own unique text-based version of the card that would be used as a template for each card's information page.
+  * What resources (apps, downloads, etc.) helped, or hurt this project? 
+  * -- Response -- The tutorials included in this project were sufficient to get started on using Jekyll.
+  * What was overlooked in the tutorials or references provided? 
+  * -- Response -- The tutorials and references were sufficient.
